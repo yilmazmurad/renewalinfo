@@ -1,0 +1,6 @@
+coverage.out
+coverage.html
+coverage.lib
+coverage.cli
+/renewalinfo
+/cmd/renewalinfo/renewalinfo
